@@ -1,4 +1,4 @@
-# Bib PDF Grabber
+# Bib "PDF" Grabber
 
 Tools to extract URLs from a BibTeX file and aggressively (but lawfully) fetch open-access PDFs. Designed for fast triage on large `.bib` files exported from Overleaf/Zotero/etc.
 
