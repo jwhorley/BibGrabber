@@ -15,6 +15,8 @@ Tools to extract URLs from a BibTeX file and aggressively (but lawfully) fetch o
 * **`.env.example`** – template for environment variables.
 * **`.gitignore`** – ignores build artifacts, `PDFGrab/` downloads, virtualenvs, and `.env`.
 
+> Also a sample `.bib` file is included from our https://ifml.institute/ annual reporting as a sample of both open access and restricted PDFs.
+
 ## Install
 
 ```bash\python3 -m venv .venv && source .venv/bin/activate  # optional but recommended
