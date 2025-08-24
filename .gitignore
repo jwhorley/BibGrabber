@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+build/
+dist/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Outputs
+PDFGrab/
+*_download_log.csv
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results
+url-output.csv
+/PDFGrab/
+*_download_log.csv
